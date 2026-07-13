@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Menu Driven Calculator</title>
+</head>
+
+<body>
+
+<h2>Menu Driven Calculator</h2>
+
+First Number:
+<input type="number" id="a"><br><br>
+
+Second Number:
+<input type="number" id="b"><br><br>
+
+Operation:
+<select id="c">
+    <option value="+">Addition</option>
+    <option value="-">Subtraction</option>
+    <option value="*">Multiplication</option>
+    <option value="/">Division</option>
+    <option value="%">Modulus</option>
+</select>
+
+<br><br>
+
+<button onclick="cal()">Calculate</button>
+<button type="reset">Reset</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function cal()
+{
+    var x = Number(document.getElementById("a").value);
+    var y = Number(document.getElementById("b").value);
+    var op = document.getElementById("c").value;
+    var ans;
+
+    if(op=="+")
+    {
+        ans = x + y;
+    }
+    else if(op=="-")
+    {
+        ans = x - y;
+    }
+    else if(op=="*")
+    {
+        ans = x * y;
+    }
+    else if(op=="/")
+    {
+        ans = x / y;
+    }
+    else
+    {
+        ans = x % y;
+    }
+
+    document.getElementById("result").innerHTML = "Result = " + ans;
+}
+
+</script>
+
+</body>
+
+</html>
